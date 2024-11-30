@@ -5,17 +5,27 @@ Customising your LinkedIn profile URL makes it easier to share your profile and 
 ## Step 1: Log In to LinkedIn
 1. Open your web browser and go to [linkedin.com](https://linkedin.com/).
 2. Enter your email address and password, then click Sign In.
+
+![](https://github.com/thearitdey/portfolio/blob/main/Step%201.png)
+
 ## Step 2: Access Your Profile
 Once logged in, navigate to your profile:
 1. Click on your profile picture or Me icon in the top-right corner.
 2. Select View Profile from the dropdown menu.
+
+![](https://github.com/thearitdey/portfolio/blob/main/Step%202.png)
+
 ## Step 3: Open the URL Customisation Settings
 1. On your profile page, look to the right-hand side of the screen.
 2. Click on Edit public profile & URL (located in the upper right corner).
 
+![](https://github.com/thearitdey/portfolio/blob/main/Step%203.png)
+
 ## Step 4: Edit Your URL
 1. On the new page that opens, find the Edit your custom URL section in the top-right corner.
 2. Click the pencil icon next to your current URL.
+
+![](https://github.com/thearitdey/portfolio/blob/main/Step%204.png)
 
 ## Step 5: Customise Your URL
 1. In the text box, enter your desired URL.
@@ -23,8 +33,12 @@ Once logged in, navigate to your profile:
 * Avoid special characters, spaces, or long strings.
 2. Ensure the URL is simple, professional, and related to your name or brand.
 
+![](https://github.com/thearitdey/portfolio/blob/main/Step%205.png)
+
 ## Step 6: Save Changes
 Once you've entered your new URL, click the Save button.
+
+![](https://github.com/thearitdey/portfolio/blob/main/Step%206.png)
 
 ## Step 7: Confirm Your Changes
 1. Navigate back to your profile to confirm that your customised URL appears at the top of the page.
