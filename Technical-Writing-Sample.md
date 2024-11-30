@@ -1,0 +1,47 @@
+# How to Customise Your LinkedIn Profile URL: A Step-by-Step Guide
+
+Customising your LinkedIn profile URL makes it easier to share your profile and gives it a more professional appearance. Follow this step-by-step guide to learn how to personalise your LinkedIn URL.
+
+## Step 1: Log In to LinkedIn
+1. Open your web browser and go to [linkedin.com](https://linkedin.com/).
+2. Enter your email address and password, then click Sign In.
+
+## Step 2: Access Your Profile
+Once logged in, navigate to your profile:
+1. Click on your profile picture or Me icon in the top-right corner.
+2. Select View Profile from the dropdown menu.
+
+## Step 3: Open the URL Customisation Settings
+1. On your profile page, look to the right-hand side of the screen.
+2. Click on Edit public profile & URL (located in the upper right corner).
+
+## Step 4: Edit Your URL
+1. On the new page that opens, find the Edit your custom URL section in the top-right corner.
+2. Click the pencil icon next to your current URL.
+
+## Step 5: Customise Your URL
+1. In the text box, enter your desired URL.
+* LinkedIn URLs can include letters, numbers, and hyphens. Example: linkedin.com/in/yourname.
+* Avoid special characters, spaces, or long strings.
+2. Ensure the URL is simple, professional, and related to your name or brand.
+
+## Step 6: Save Changes
+Once you've entered your new URL, click the Save button.
+
+## Step 7: Confirm Your Changes
+1. Navigate back to your profile to confirm that your customised URL appears at the top of the page.
+2. Test your new URL by copying and pasting it into a web browser.
+
+## Additional Tips
+* Keep your URL consistent with your personal or professional brand (e.g., john-doe instead of user123).
+* If your desired URL is already taken, try adding your middle initial, job title, or location (e.g., john-doe-writer).
+* Update your LinkedIn profile regularly to ensure your customised URL reflects your current branding.
+
+## Common Issues and Troubleshooting
+| Issue | Solution |
+---|---
+| Error Saving URL | If LinkedIn says your desired URL is unavailable, choose a variation of your name. |
+| URL Too Long | Keep it concise for readability and easy sharing. |
+| Forgotten URL | If you forget your customised URL, you can always revisit the customisation page to view or edit it. |
+
+By following these steps, you’ll enhance your LinkedIn profile’s shareability and professionalism.
