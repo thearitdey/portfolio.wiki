@@ -74,8 +74,8 @@ By following these steps, you’ll enhance your LinkedIn profile’s shareabilit
 
 Check out this video tutorial for a better understanding:
 <div align="left">
-<a href="https://www.youtube.com/watch?v=kK8Z289MSSg&ab_channel=VendySteinberga">
-<img src="https://github.com/thearitdey/portfolio/blob/main/Sample%20Vid%20Thumb.png">
+<a href="https://www.youtube.com/watch?v=kK8Z289MSSg">
+<img src="https://img.youtube.com/vi/kK8Z289MSSg/0.jpg" style="width:100%;">
 </a>
 </div>
 
