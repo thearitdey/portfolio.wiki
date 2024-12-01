@@ -1,7 +1,7 @@
 # Table of Contents
 1. [How to Customise Your LinkedIn Profile URL: A Step-by-Step Guide](#how-to-customise-your-linkedin-profile-url-a-step-by-step-guide)
-2. [Concept](#concept)
-3. [Task](#task)
+2. [Summary](#summary)
+3. [Steps to Customise Your LinkedIn Profile URL](#steps-to-customise-your-linkedin-profile-url)
 4. [Step 1: Log In to LinkedIn](#step-1-log-in-to-linkedin)
 5. [Step 2: Access Your Profile](#step-2-access-your-profile)
 6. [Step 3: Open the URL Customisation Settings](#step-3-open-the-url-customisation-settings)
@@ -15,11 +15,11 @@
 
 # How to Customise Your LinkedIn Profile URL: A Step-by-Step Guide
 
-## Concept
+## Summary
 Your LinkedIn profile URL is a unique web address that links directly to your professional profile. By customising this URL, you can create a cleaner, more professional link that's easier to share on resumes, email signatures, or business cards. This guide provides a straightforward, step-by-step process to personalise your LinkedIn URL, helping you stand out and reinforce your personal brand online.
 
 
-## Task
+## Steps to Customise Your LinkedIn Profile URL
 Customising your LinkedIn profile URL makes it easier to share your profile and gives it a more professional appearance. Follow this step-by-step guide to learn how to personalise your LinkedIn URL.
 
 ### Step 1: Log In to LinkedIn
