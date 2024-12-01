@@ -72,4 +72,11 @@ Once you've entered your new URL, click the Save button.
 
 By following these steps, you’ll enhance your LinkedIn profile’s shareability and professionalism.
 
+Check out this video tutorial for a better understanding:
+<div align="left">
+<a href="https://www.youtube.com/watch?v=kK8Z289MSSg&ab_channel=VendySteinberga">
+<img src="https://github.com/thearitdey/portfolio/blob/main/Sample%20Vid%20Thumb.png">
+</a>
+</div>
+
 Like my sample? Reach out to me at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com).
