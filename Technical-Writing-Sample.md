@@ -81,7 +81,7 @@ Once you've entered your new URL, click the Save button.
 By following these steps, you’ll enhance your LinkedIn profile’s shareability and professionalism.
 
 ## Reference
-Please feel free to check out this video tutorial for a better understanding.
+Check out this video tutorial for a better understanding.
 <div align="left">
 <a href="https://www.youtube.com/watch?v=kK8Z289MSSg">
 <img src="https://img.youtube.com/vi/kK8Z289MSSg/0.jpg" style="width:100%;">
