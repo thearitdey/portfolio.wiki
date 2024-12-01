@@ -1,45 +1,53 @@
 # Table of Contents
 1. [How to Customise Your LinkedIn Profile URL: A Step-by-Step Guide](#how-to-customise-your-linkedin-profile-url-a-step-by-step-guide)
-2. [Step 1: Log In to LinkedIn](#step-1-log-in-to-linkedin)
-3. [Step 2: Access Your Profile](#step-2-access-your-profile)
-4. [Step 3: Open the URL Customisation Settings](#step-3-open-the-url-customisation-settings)
-5. [Step 4: Edit Your URL](#step-4-edit-your-url)
-6. [Step 5: Customise Your URL](#step-5-customise-your-url)
-7. [Step 6: Save Changes](#step-6-save-changes)
-8. [Step 7: Confirm Your Changes](#step-7-confirm-your-changes)
-9. [Additional Tips](#additional-tips)
-10. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
+2. [Concept](#concept)
+3. [Task](#task)
+4. [Step 1: Log In to LinkedIn](#step-1-log-in-to-linkedin)
+5. [Step 2: Access Your Profile](#step-2-access-your-profile)
+6. [Step 3: Open the URL Customisation Settings](#step-3-open-the-url-customisation-settings)
+7. [Step 4: Edit Your URL](#step-4-edit-your-url)
+8. [Step 5: Customise Your URL](#step-5-customise-your-url)
+9. [Step 6: Save Changes](#step-6-save-changes)
+10. [Step 7: Confirm Your Changes](#step-7-confirm-your-changes)
+11. [Additional Tips](#additional-tips)
+12. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
+13. [Reference](#reference)
 
 # How to Customise Your LinkedIn Profile URL: A Step-by-Step Guide
 
+## Concept
+Your LinkedIn profile URL is a unique web address that links directly to your professional profile. By customising this URL, you can create a cleaner, more professional link that's easier to share on resumes, email signatures, or business cards. This guide provides a straightforward, step-by-step process to personalise your LinkedIn URL, helping you stand out and reinforce your personal brand online.
+
+
+## Task
 Customising your LinkedIn profile URL makes it easier to share your profile and gives it a more professional appearance. Follow this step-by-step guide to learn how to personalise your LinkedIn URL.
 
-## Step 1: Log In to LinkedIn
+### Step 1: Log In to LinkedIn
 1. Open your web browser and go to [linkedin.com](https://linkedin.com/).
 2. Enter your email address and password, then click Sign In.
 
 ![](https://github.com/thearitdey/portfolio/blob/main/Step%201.png)
 
-## Step 2: Access Your Profile
+### Step 2: Access Your Profile
 Once logged in, navigate to your profile:
 1. Click on your profile picture or Me icon in the top-right corner.
 2. Select View Profile from the dropdown menu.
 
 ![](https://github.com/thearitdey/portfolio/blob/main/Step%202.png)
 
-## Step 3: Open the URL Customisation Settings
+### Step 3: Open the URL Customisation Settings
 1. On your profile page, look to the right-hand side of the screen.
 2. Click on Edit public profile & URL (located in the upper right corner).
 
 ![](https://github.com/thearitdey/portfolio/blob/main/Step%203.png)
 
-## Step 4: Edit Your URL
+### Step 4: Edit Your URL
 1. On the new page that opens, find the Edit your custom URL section in the top-right corner.
 2. Click the pencil icon next to your current URL.
 
 ![](https://github.com/thearitdey/portfolio/blob/main/Step%204.png)
 
-## Step 5: Customise Your URL
+### Step 5: Customise Your URL
 1. In the text box, enter your desired URL.
 * LinkedIn URLs can include letters, numbers, and hyphens. Example: linkedin.com/in/yourname.
 * Avoid special characters, spaces, or long strings.
@@ -47,12 +55,12 @@ Once logged in, navigate to your profile:
 
 ![](https://github.com/thearitdey/portfolio/blob/main/Step%205.png)
 
-## Step 6: Save Changes
+### Step 6: Save Changes
 Once you've entered your new URL, click the Save button.
 
 ![](https://github.com/thearitdey/portfolio/blob/main/Step%206.png)
 
-## Step 7: Confirm Your Changes
+### Step 7: Confirm Your Changes
 1. Navigate back to your profile to confirm that your customised URL appears at the top of the page.
 2. Test your new URL by copying and pasting it into a web browser.
 
@@ -72,12 +80,12 @@ Once you've entered your new URL, click the Save button.
 
 By following these steps, you’ll enhance your LinkedIn profile’s shareability and professionalism.
 
-Like my sample? Reach out to me at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com).
-
-Also, check out this video tutorial for a better understanding:
+## Reference
+Check out this video tutorial for a better understanding:
 <div align="left">
 <a href="https://www.youtube.com/watch?v=kK8Z289MSSg">
 <img src="https://img.youtube.com/vi/kK8Z289MSSg/0.jpg" style="width:100%;">
 </a>
 </div>
 
+Like my sample? Reach out to me at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com).
