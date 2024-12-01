@@ -1,3 +1,15 @@
+# Table of Contents
+1. [How to Customise Your LinkedIn Profile URL: A Step-by-Step Guide](#how-to-customise-your-linkedin-profile-url-a-step-by-step-guide)
+2. [Step 1: Log In to LinkedIn](#step-1-log-in-to-linkedin)
+3. [Step 2: Access Your Profile](#step-2-access-your-profile)
+4. [Step 3: Open the URL Customisation Settings](#step-3-open-the-url-customisation-settings)
+5. [Step 4: Edit Your URL](#step-4-edit-your-url)
+6. [Step 5: Customise Your URL](#step-5-customise-your-url)
+7. [Step 6: Save Changes](#step-6-save-changes)
+8. [Step 7: Confirm Your Changes](#step-7-confirm-your-changes)
+9. [Additional Tips](#additional-tips)
+10. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
+
 # How to Customise Your LinkedIn Profile URL: A Step-by-Step Guide
 
 Customising your LinkedIn profile URL makes it easier to share your profile and gives it a more professional appearance. Follow this step-by-step guide to learn how to personalise your LinkedIn URL.
@@ -44,6 +56,8 @@ Once you've entered your new URL, click the Save button.
 1. Navigate back to your profile to confirm that your customised URL appears at the top of the page.
 2. Test your new URL by copying and pasting it into a web browser.
 
+![](https://github.com/thearitdey/portfolio/blob/main/Step%207.png)
+
 ## Additional Tips
 * Keep your URL consistent with your personal or professional brand (e.g., john-doe instead of user123).
 * If your desired URL is already taken, try adding your middle initial, job title, or location (e.g., john-doe-writer).
@@ -57,3 +71,5 @@ Once you've entered your new URL, click the Save button.
 | Forgotten URL | If you forget your customised URL, you can always revisit the customisation page to view or edit it. |
 
 By following these steps, you’ll enhance your LinkedIn profile’s shareability and professionalism.
+
+Like my sample? Reach out to me at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com).
