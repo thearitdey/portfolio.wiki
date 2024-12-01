@@ -72,11 +72,12 @@ Once you've entered your new URL, click the Save button.
 
 By following these steps, you’ll enhance your LinkedIn profile’s shareability and professionalism.
 
-Check out this video tutorial for a better understanding:
+Like my sample? Reach out to me at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com).
+
+Also, check out this video tutorial for a better understanding:
 <div align="left">
 <a href="https://www.youtube.com/watch?v=kK8Z289MSSg">
 <img src="https://img.youtube.com/vi/kK8Z289MSSg/0.jpg" style="width:100%;">
 </a>
 </div>
 
-Like my sample? Reach out to me at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com).
