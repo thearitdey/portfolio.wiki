@@ -10,8 +10,8 @@
 9. [Step 6: Save Changes](#step-6-save-changes)
 10. [Step 7: Confirm Your Changes](#step-7-confirm-your-changes)
 11. [Additional Tips](#additional-tips)
-12. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
-13. [Reference](#reference)
+12. [Reference](#reference)
+13. [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
 
 # How to Customise Your LinkedIn Profile URL: A Step-by-Step Guide
 
@@ -66,21 +66,21 @@ Once you've entered your new URL, click the Save button.
 
 ![](https://github.com/thearitdey/portfolio/blob/main/Step%207.png)
 
-## Additional Tips
+By following these steps, you’ll enhance your LinkedIn profile’s shareability and professionalism.
+
+### Additional Tips
 * Keep your URL consistent with your personal or professional brand (e.g., john-doe instead of user123).
 * If your desired URL is already taken, try adding your middle initial, job title, or location (e.g., john-doe-writer).
 * Update your LinkedIn profile regularly to ensure your customised URL reflects your current branding.
 
-## Common Issues and Troubleshooting
+## Reference
+### Common Issues and Troubleshooting
 | Issue | Solution |
 ---|---
 | Error Saving URL | If LinkedIn says your desired URL is unavailable, choose a variation of your name. |
 | URL Too Long | Keep it concise for readability and easy sharing. |
 | Forgotten URL | If you forget your customised URL, you can always revisit the customisation page to view or edit it. |
 
-By following these steps, you’ll enhance your LinkedIn profile’s shareability and professionalism.
-
-## Reference
 Check out this video tutorial for a better understanding.
 <div align="left">
 <a href="https://www.youtube.com/watch?v=kK8Z289MSSg">
