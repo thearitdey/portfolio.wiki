@@ -1,0 +1,1 @@
+As a Content Marketing Specialist with 6 years of experience, I create engaging, audience-focused content for diverse marketing channels. From attention-grabbing emails to SEO-rich articles, I ensure every piece aligns with business goals and resonates with the target audience.
