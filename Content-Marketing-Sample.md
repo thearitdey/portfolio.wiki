@@ -4,13 +4,13 @@ As a Content Marketing Specialist with 6 years of experience, I create engaging,
 
 ## 1. Emails: Driving Engagement One Click at a Time
 
-### Crafting Emails That Open Doors - And Get Opened!
+### Crafting Emails That Open Doors and Get Opened!
 
-Example: A high-conversion email campaign for GoDigit that boosted open rates by 35% and click-through rates by 20%.
+Example: A high-conversion email campaign for WeightWorld that boosted open rates by 35% and click-through rates by 20%.
 
 Approach: Strategic subject lines, personalised CTAs, and optimised designs for readability.
 
-Sample: [Link to email mockup]
+Sample: [Link to email mockup](https://www.weightworld.uk/newsletter/wwuk-boost-night-sale-flat-30per-off-june-2024/index.html?utm_source=newsletter&utm_medium=email&utm_campaign=wwuk-boost-night-sale-flat-30per-off-june-2024&utm_keyword=weightworlduk&utm_content=view-in-browser)
 
 ## 2. Product Pages: Turning Browsers into Buyers
 
@@ -54,6 +54,6 @@ Sample: [Link to video](https://www.youtube.com/watch?v=Xklsmq3UQ_Q).
 
 ## Ready to Collaborate? Let’s Create Something Amazing!
 
-Explore how my tailored content strategies can elevate your brand.
+Explore how my tailored content strategies can take your brand to new heights.
 
 Reach out to me at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com)
