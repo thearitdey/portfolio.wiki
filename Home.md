@@ -16,4 +16,6 @@ Simplifying complex ideas is my forte. Whether it’s user manuals, software doc
 
 Thank you for visiting my portfolio! I’d love the opportunity to collaborate and bring your projects to life. 
 
+Here's my [updated resume](https://github.com/thearitdey/portfolio/blob/main/Arit%20Shom%20Dey%20-%20Resume%20-%20December%202024.pdf) for your reference!
+
 Get in touch at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com) to discuss how I can contribute to your success.
