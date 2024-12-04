@@ -10,10 +10,10 @@ From SEO-friendly blog posts to captivating web copy, I specialise in creating c
 
 ## Precision in Technical Writing
 
-Simplifying complex ideas is my forte. Whether it’s user manuals, software documentation, or instructional how-to pieces, my technical writing ensures clarity and usability. Explore my [Technical Writing Sample](https://github.com/thearitdey/portfolio/wiki/Technical-Writing-Sample) to see my work in action.
+Simplifying complex ideas is my forte. Whether it’s user manuals, software documentation, or instructional how-to pieces, my technical writing accompanied by intuitive visuals ensures compliance with DITA XML standards, structure, clarity and usability. Explore my [Technical Writing Sample](https://github.com/thearitdey/portfolio/wiki/Technical-Writing-Sample) to see my work in action.
 
 ## Interested?
 
 Thank you for visiting my portfolio! I’d love the opportunity to collaborate and bring your projects to life. 
 
-Feel free to get in touch at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com) to discuss how I can contribute to your success.
+Get in touch at [arit.dey7@gmail.com](mailto:arit.dey7@gmail.com) to discuss how I can contribute to your success.
