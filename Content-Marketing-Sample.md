@@ -26,11 +26,11 @@ Sample: [Link to product page](https://www.weightworld.uk/ashwagandha-gummies.ht
 
 ### SEO Meets Storytelling: Articles That Inform and Inspire
 
-Example: An SEO-optimised blog post for WeightWorld that ranked #3 on Google for [collagen supplements] and increased organic traffic by 40%.
+Example: An SEO-optimised blog post for WeightWorld that ranked #3 on Google for [vibration plate exercises] and increased organic traffic by 40%.
 
 Approach: Thorough keyword research, structured formats, and reader-centric language.
 
-Sample: [Link to published article](https://www.weightworld.uk/health-wellness-hub/supplements/the-ultimate-guide-to-collagen.html).
+Sample: [Link to published article](https://www.weightworld.uk/health-wellness-hub/fitness-and-exercise/vibration-plate-exercises-for-fat-loss.html).
 
 ## 4. Social Media: Creating Scroll-Stopping Content
 
