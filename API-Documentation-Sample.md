@@ -41,7 +41,9 @@ The Stripe API supports **API Key Authentication**, which is both simple and sec
 Example Authentication in cURL
 
 bash
+
 Copy code
+
 curl https://api.stripe.com/v1/customers \
   -u sk_test_4eC39HqLyjWDarjtT1zdp7dc:
 
@@ -74,7 +76,9 @@ The Stripe API supports various types of requests, including:
 **Request**
 
 bash
+
 Copy code
+
 curl https://api.stripe.com/v1/customers \
   -u sk_test_4eC39HqLyjWDarjtT1zdp7dc: \
   -d email="customer@example.com" \
@@ -83,7 +87,9 @@ curl https://api.stripe.com/v1/customers \
 **Response**
 
 json
+
 Copy code
+
 {
   "id": "cus_Jz1Xx7b9oGtgxQ",
   "object": "customer",
