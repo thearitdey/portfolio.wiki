@@ -44,12 +44,13 @@ bash
 
 Copy code
 
-curl https://api.stripe.com/v1/customers \
-  -u sk_test_4eC39HqLyjWDarjtT1zdp7dc:
+`curl https://api.stripe.com/v1/customers \`
+
+  `-u sk_test_4eC39HqLyjWDarjtT1zdp7dc:`
 
 In this example:
 
-* sk_test_4eC39HqLyjWDarjtT1zdp7dc is your Secret Key. Ensure you never share or expose this key publicly.
+* `sk_test_4eC39HqLyjWDarjtT1zdp7dc` is your Secret Key. Ensure you never share or expose this key publicly.
 
 * Replace the placeholder key with your actual key from the Stripe dashboard.
 
@@ -79,10 +80,13 @@ bash
 
 Copy code
 
-curl https://api.stripe.com/v1/customers \
-  -u sk_test_4eC39HqLyjWDarjtT1zdp7dc: \
-  -d email="customer@example.com" \
-  -d description="My first customer"
+`curl https://api.stripe.com/v1/customers \`
+
+  `-u sk_test_4eC39HqLyjWDarjtT1zdp7dc: \`
+
+  `-d email="customer@example.com" \`
+
+  `-d description="My first customer"`
 
 **Response**
 
@@ -90,13 +94,19 @@ json
 
 Copy code
 
-{
-  "id": "cus_Jz1Xx7b9oGtgxQ",
-  "object": "customer",
-  "email": "customer@example.com",
-  "description": "My first customer",
-  "created": 1695738472
-}
+`{`
+
+  `"id": "cus_Jz1Xx7b9oGtgxQ",`
+
+  `"object": "customer",`
+
+  `"email": "customer@example.com",`
+
+  `"description": "My first customer",`
+
+  `"created": 1695738472`
+
+`}`
 
 ### Notes
 
